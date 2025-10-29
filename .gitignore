@@ -1,0 +1,59 @@
+## Visual Studio & .NET
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+*.pdb
+*.cache
+*.config
+*.dbmdl
+*.bak
+*.tmp
+*.temp
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vsconfig
+.idea/
+.vscode/
+publish/
+artifacts/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+
+## Entity Framework
+*.edmx.diagram
+*.edmx.sql
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Copilot
+copilot.*
+*.copilot/
+.copilot/
+copilot.json
+copilot.yaml
+copilot.toml
+
+## OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## TFS
+$tf/
+
+## Rider
+.idea/
+
+## StyleCop
+StyleCopReport.xml
+``
