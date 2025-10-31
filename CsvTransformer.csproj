@@ -21,20 +21,12 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<None Remove="Achtung.ico" />
-		<None Remove="Achtung.png" />
 		<None Remove="RittalLogo.ico" />
 		<None Remove="Rittal_Logo.png" />
 		<None Remove="Transformer.ico" />
 	</ItemGroup>
 
 	<ItemGroup>
-		<Resource Include="Achtung.ico">
-			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
-		</Resource>
-		<Resource Include="Achtung.png">
-			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
-		</Resource>
 		<Resource Include="RittalLogo.ico">
 			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
 		</Resource>
